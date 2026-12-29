@@ -2,8 +2,6 @@ doc "Awesome Power BI" {
   badges []
   | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-  toc = auto
-
   | > A curated list of tools, resources, datasets, templates, learning materials, and communities for Microsoft Power BI.
   |
   | Microsoft Power BI is one of the world's most widely used business intelligence and data visualization platforms. It enables analysts, developers, business users, and decision-makers to transform data into interactive dashboards, reports, and actionable insights.
@@ -12,6 +10,7 @@ doc "Awesome Power BI" {
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
+toc = auto
   section "Official Resources" {
     | Official Microsoft documentation, services, and learning resources.
     |

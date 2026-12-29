@@ -4,6 +4,14 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
+> A curated list of tools, resources, datasets, templates, learning materials, and communities for Microsoft Power BI.
+
+Microsoft Power BI is one of the world's most widely used business intelligence and data visualization platforms. It enables analysts, developers, business users, and decision-makers to transform data into interactive dashboards, reports, and actionable insights.
+
+This list is intended for data analysts, business intelligence professionals, developers, data engineers, executives, students, and anyone looking to build, share, and manage data-driven insights using Power BI.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Official Resources](#official-resources)
@@ -18,14 +26,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of tools, resources, datasets, templates, learning materials, and communities for Microsoft Power BI.
-
-Microsoft Power BI is one of the world's most widely used business intelligence and data visualization platforms. It enables analysts, developers, business users, and decision-makers to transform data into interactive dashboards, reports, and actionable insights.
-
-This list is intended for data analysts, business intelligence professionals, developers, data engineers, executives, students, and anyone looking to build, share, and manage data-driven insights using Power BI.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Official Resources
 
