@@ -1,8 +1,23 @@
-# Awesome Power BI [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Power BI
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support)
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome)
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+## Table of Contents
+
+- [Official Resources](#official-resources)
+- [Learning Resources](#learning-resources)
+- [DAX & Data Modeling](#dax-data-modeling)
+- [Visualization & Reporting](#visualization-reporting)
+- [Templates & Themes](#templates-themes)
+- [Data Sources & Connectors](#data-sources-connectors)
+- [Tools & Utilities](#tools-utilities)
+- [Communities](#communities)
+- [Books](#books)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of tools, resources, datasets, templates, learning materials, and communities for Microsoft Power BI.
 
@@ -11,19 +26,6 @@ Microsoft Power BI is one of the world's most widely used business intelligence 
 This list is intended for data analysts, business intelligence professionals, developers, data engineers, executives, students, and anyone looking to build, share, and manage data-driven insights using Power BI.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Official Resources](#official-resources)
-- [Learning Resources](#learning-resources)
-- [DAX & Data Modeling](#dax--data-modeling)
-- [Visualization & Reporting](#visualization--reporting)
-- [Templates & Themes](#templates--themes)
-- [Data Sources & Connectors](#data-sources--connectors)
-- [Tools & Utilities](#tools--utilities)
-- [Communities](#communities)
-- [Books](#books)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Official Resources
 
@@ -142,4 +144,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
