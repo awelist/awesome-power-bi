@@ -1,6 +1,6 @@
 doc "Awesome Power BI" {
   badges []
-  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
   | > A curated list of tools, resources, datasets, templates, learning materials, and communities for Microsoft Power BI.
   |
@@ -8,7 +8,7 @@ doc "Awesome Power BI" {
   |
   | This list is intended for data analysts, business intelligence professionals, developers, data engineers, executives, students, and anyone looking to build, share, and manage data-driven insights using Power BI.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 toc = auto
   section "Official Resources" {
@@ -109,15 +109,15 @@ toc = auto
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Microsoft](https://github.com/brandonhimpfen/awesome-microsoft) — Microsoft products, platforms, and services.
-    | - [Awesome Excel](https://github.com/brandonhimpfen/awesome-excel) — Spreadsheet analysis, automation, and reporting.
-    | - [Awesome Business Intelligence](https://github.com/brandonhimpfen/awesome-business-intelligence) — Business intelligence tools and resources.
-    | - [Awesome Data Analytics](https://github.com/brandonhimpfen/awesome-data-analytics) — Analytics platforms and methodologies.
-    | - [Awesome Data Engineering](https://github.com/brandonhimpfen/awesome-data-engineering) — Data pipelines and infrastructure.
-    | - [Awesome Data Science](https://github.com/brandonhimpfen/awesome-data-science) — Data science tools and workflows.
-    | - [Awesome SQL](https://github.com/brandonhimpfen/awesome-sql) — SQL databases and query resources.
-    | - [Awesome Azure](https://github.com/brandonhimpfen/awesome-azure) — Microsoft Azure services and resources.
-    | - [Awesome Databases](https://github.com/brandonhimpfen/awesome-databases) — Database technologies and tools.
+    | - [Awesome Microsoft](https://github.com/awelist/awesome-microsoft) — Microsoft products, platforms, and services.
+    | - [Awesome Excel](https://github.com/awelist/awesome-excel) — Spreadsheet analysis, automation, and reporting.
+    | - [Awesome Business Intelligence](https://github.com/awelist/awesome-business-intelligence) — Business intelligence tools and resources.
+    | - [Awesome Data Analytics](https://github.com/awelist/awesome-data-analytics) — Analytics platforms and methodologies.
+    | - [Awesome Data Engineering](https://github.com/awelist/awesome-data-engineering) — Data pipelines and infrastructure.
+    | - [Awesome Data Science](https://github.com/awelist/awesome-data-science) — Data science tools and workflows.
+    | - [Awesome SQL](https://github.com/awelist/awesome-sql) — SQL databases and query resources.
+    | - [Awesome Azure](https://github.com/awelist/awesome-azure) — Microsoft Azure services and resources.
+    | - [Awesome Databases](https://github.com/awelist/awesome-databases) — Database technologies and tools.
   }
 
   section "Contribute" {
